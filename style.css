@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #ec407a;
+}
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left:100px;
+    color: yellow;
+    border: 3px solid yellowgreen;
+}
+h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+    color: rgb(101, 202, 176);
+    border: 3px solid yellowgreen;
+    padding: ;
+}
